@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Beauty Garden by Sabina Glezer — nagu studija Rīgā, Avotu ielā 1. Manikīrs, pedikīrs, gēla nagi un meikaps. Pieraksts tiešsaistē.">
+  <title>Beauty Garden by Sabina Glezer — nagu studija Rīgā</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#sakums" aria-label="Beauty Garden — uz sākumu">
+      <span class="logo-mark" aria-hidden="true">✿</span>
+      <span class="logo-text">Beauty Garden<small>by Sabina Glezer</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Galvenā navigācija">
+      <a href="#par-mums">Par mums</a>
+      <a href="#pakalpojumi">Pakalpojumi</a>
+      <a href="#galerija">Galerija</a>
+      <a href="#atsauksmes">Atsauksmes</a>
+      <a href="#kontakti">Kontakti</a>
+    </nav>
+    <a class="button button-small header-cta" href="#pieraksts">Pierakstīties</a>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="sakums">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=2000&auto=format&fit=crop" alt="Elegants manikīrs tuvplānā">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow eyebrow-light reveal">Nagu studija · Avotu iela 1, Rīga</p>
+        <h1 class="reveal">Beauty Garden<br><span>by Sabina Glezer</span></h1>
+        <p class="hero-lead reveal">Kopti nagi, mierīga atmosfēra un rūpīga attieksme pret katru detaļu. Manikīrs, pedikīrs, gēla nagi un meikaps pašā Rīgas centrā.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-gold" href="#pieraksts">Pierakstīties vizītei</a>
+          <a class="button button-outline-light" href="#pakalpojumi">Skatīt cenas</a>
+        </div>
+        <ul class="hero-facts reveal">
+          <li><strong>4,7 ★</strong><span>klientu vērtējums</span></li>
+          <li><strong>Katru dienu</strong><span>9:00–20:00</span></li>
+          <li><strong>Avotu iela 1</strong><span>Rīgas centrs</span></li>
+        </ul>
+      </div>
+      <a class="hero-scroll" href="#par-mums" aria-label="Ritināt uz leju"><span></span></a>
+    </section>
+
+    <!-- Par mums -->
+    <section class="section about" id="par-mums">
+      <div class="about-grid">
+        <div class="about-media reveal">
+          <img class="about-img-main" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=1200&auto=format&fit=crop" alt="Manikīra procedūra studijā" loading="lazy">
+          <img class="about-img-small" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=800&auto=format&fit=crop" alt="Nagu laku krāsu palete" loading="lazy">
+          <div class="about-badge"><strong>4,7</strong><span>klientu vērtējums</span></div>
+        </div>
+        <div class="about-text reveal">
+          <p class="eyebrow">Par studiju</p>
+          <h2>Skaistums, kas sakņojas <em>rūpēs</em></h2>
+          <p>Beauty Garden ir nagu studija pašā Rīgas centrā, kur katra vizīte ir mazs atpūtas brīdis. Mēs ticam, ka kopti nagi ir pašpārliecības daļa, tāpēc katram klientam veltām laiku, uzmanību un rūpīgu darbu līdz pēdējai detaļai.</p>
+          <p>Strādājam ar kvalitatīviem materiāliem un sekojam līdzi jaunākajām tendencēm — no klasiskā manikīra līdz sarežģītiem gēla nagu dizainiem.</p>
+          <ul class="about-points">
+            <li>Rūpīgs darbs un sterili instrumenti</li>
+            <li>Ērts darba laiks katru dienu 9:00–20:00</li>
+            <li>Avotu iela 1 — viegli sasniedzama vieta centrā</li>
+          </ul>
+          <a class="button" href="#pieraksts">Pierakstīties</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pakalpojumi -->
+    <section class="section section-tinted" id="pakalpojumi">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Pakalpojumi un cenas</p>
+        <h2>Izvēlieties sev piemērotāko</h2>
+        <p>Cenas norādītas “no” — gala cena atkarīga no darba apjoma un dizaina sarežģītības.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist" aria-label="Pakalpojumu kategorijas">
+        <button class="tab is-active" type="button" role="tab" id="tab-manikirs" aria-selected="true" aria-controls="panel-manikirs" data-tab="manikirs">Manikīrs</button>
+        <button class="tab" type="button" role="tab" id="tab-pedikirs" aria-selected="false" aria-controls="panel-pedikirs" data-tab="pedikirs" tabindex="-1">Pedikīrs</button>
+        <button class="tab" type="button" role="tab" id="tab-citi" aria-selected="false" aria-controls="panel-citi" data-tab="citi" tabindex="-1">Citi</button>
+      </div>
+
+      <div class="price-wrap reveal">
+        <div class="tab-panel is-active" role="tabpanel" id="panel-manikirs" aria-labelledby="tab-manikirs" data-panel="manikirs">
+          <ul class="price-list">
+            <li><span class="price-name">Klasiskais manikīrs</span><span class="price-dots"></span><strong>no 30 €</strong></li>
+            <li><span class="price-name">Gēllakas manikīrs</span><span class="price-dots"></span><strong>no 40 €</strong></li>
+            <li><span class="price-name">Gēla nagu pieaudzēšana</span><span class="price-dots"></span><strong>no 60 €</strong></li>
+            <li><span class="price-name">Gēla nagu korekcija</span><span class="price-dots"></span><strong>no 50 €</strong></li>
+            <li><span class="price-name">Gēla nagu noņemšana</span><span class="price-dots"></span><strong>no 20 €</strong></li>
+            <li><span class="price-name">Manikīrs vīriešiem</span><span class="price-dots"></span><strong>no 30 €</strong></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-pedikirs" aria-labelledby="tab-pedikirs" data-panel="pedikirs" hidden>
+          <ul class="price-list">
+            <li><span class="price-name">Gēllakas pedikīrs</span><span class="price-dots"></span><strong>no 30 €</strong></li>
+            <li><span class="price-name">Klasiskais pedikīrs</span><span class="price-dots"></span><strong>no 30 €</strong></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-citi" aria-labelledby="tab-citi" data-panel="citi" hidden>
+          <ul class="price-list">
+            <li><span class="price-name">Parafīna vanniņa</span><span class="price-dots"></span><strong>no 10 €</strong></li>
+            <li><span class="price-name">Meikaps</span><span class="price-dots"></span><strong>cena pēc vienošanās</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerija -->
+    <section class="section" id="galerija">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Galerija</p>
+        <h2>Mūsu darbi un atmosfēra</h2>
+        <p>Vairāk darbu skatieties mūsu Instagram <a href="https://www.instagram.com/beautygarden_bysabinaglezer" target="_blank" rel="noopener">@beautygarden_bysabinaglezer</a></p>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-item gallery-tall reveal"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?q=80&w=1000&auto=format&fit=crop" alt="Gēllakas manikīrs" loading="lazy"></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?q=80&w=1000&auto=format&fit=crop" alt="Studijas interjers" loading="lazy"></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=1000&auto=format&fit=crop" alt="Nagu dizains tuvplānā" loading="lazy"></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=1000&auto=format&fit=crop" alt="Skaistumkopšanas procedūra" loading="lazy"></figure>
+        <figure class="gallery-item gallery-wide reveal"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=1400&auto=format&fit=crop" alt="Meikaps" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- Atsauksmes -->
+    <section class="section section-tinted" id="atsauksmes">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Atsauksmes</p>
+        <h2>Ko saka mūsu klienti</h2>
+      </div>
+      <div class="reviews">
+        <figure class="review reveal">
+          <div class="stars" aria-label="Vērtējums: 5 no 5">★★★★★</div>
+          <blockquote>“Ļoti patīkama atmosfēra un rūpīgs manikīrs. Nagi izskatās kopti ilgi, noteikti atgriezīšos.”</blockquote>
+          <figcaption>— Anna</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="stars" aria-label="Vērtējums: 5 no 5">★★★★★</div>
+          <blockquote>“Pierakstījos uz pedikīru, viss notika laikus un bez steigas. Rezultāts tiešām iepriecināja.”</blockquote>
+          <figcaption>— Laura</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <div class="stars" aria-label="Vērtējums: 5 no 5">★★★★★</div>
+          <blockquote>“Skaists gēla nagu dizains un laipna attieksme. Šī ir kļuvusi par manu iecienītāko studiju.”</blockquote>
+          <figcaption>— Kristīne</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Pieraksts -->
+    <section class="section section-booking" id="pieraksts">
+      <img class="booking-bg" src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?q=80&w=1800&auto=format&fit=crop" alt="" aria-hidden="true" loading="lazy">
+      <div class="booking-overlay"></div>
+      <div class="booking-layout">
+        <div class="booking-intro reveal">
+          <p class="eyebrow eyebrow-light">Pieraksts</p>
+          <h2>Pierakstieties vizītei</h2>
+          <p>Aizpildiet formu, un mēs sazināsimies ar jums, lai apstiprinātu laiku. Vai zvaniet mums: <a href="tel:+37126059142">+371 26059142</a>.</p>
+          <p class="booking-note">Strādājam katru dienu 9:00–20:00 · Avotu iela 1, Rīga</p>
+        </div>
+
+        <form class="booking-form reveal" id="booking-form" novalidate>
+          <label>
+            Vārds
+            <input type="text" name="name" autocomplete="name" placeholder="Jūsu vārds" required>
+          </label>
+          <label>
+            Telefona numurs
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+371 …" required>
+          </label>
+          <label>
+            Pakalpojums
+            <select name="service" required>
+              <option value="">Izvēlieties pakalpojumu</option>
+              <option>Klasiskais manikīrs</option>
+              <option>Gēllakas manikīrs</option>
+              <option>Gēllakas pedikīrs</option>
+              <option>Klasiskais pedikīrs</option>
+              <option>Gēla nagu pieaudzēšana</option>
+              <option>Gēla nagu korekcija</option>
+              <option>Gēla nagu noņemšana</option>
+              <option>Manikīrs vīriešiem</option>
+              <option>Parafīna vanniņa</option>
+              <option>Meikaps</option>
+            </select>
+          </label>
+          <label>
+            Vēlamais datums
+            <input type="date" name="date" required>
+          </label>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button class="button button-gold button-full" type="submit">Nosūtīt pieteikumu</button>
+          <div class="form-success" id="form-success" role="status" hidden>
+            <strong>Paldies! Pieteikums saņemts.</strong>
+            <span id="form-success-text"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Kontakti -->
+    <section class="section" id="kontakti">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Kontakti</p>
+        <h2>Gaidām jūs ciemos</h2>
+      </div>
+      <div class="contacts">
+        <div class="contact-card reveal">
+          <span class="contact-icon" aria-hidden="true">⌖</span>
+          <h3>Adrese</h3>
+          <p>Avotu iela 1<br>Rīga</p>
+        </div>
+        <div class="contact-card reveal">
+          <span class="contact-icon" aria-hidden="true">✆</span>
+          <h3>Telefons</h3>
+          <p><a href="tel:+37126059142">+371 26059142</a></p>
+        </div>
+        <div class="contact-card reveal">
+          <span class="contact-icon" aria-hidden="true">◎</span>
+          <h3>Instagram</h3>
+          <p><a href="https://www.instagram.com/beautygarden_bysabinaglezer" target="_blank" rel="noopener">@beautygarden_bysabinaglezer</a></p>
+        </div>
+        <div class="contact-card reveal">
+          <span class="contact-icon" aria-hidden="true">◐</span>
+          <h3>Darba laiks</h3>
+          <p>Katru dienu<br>9:00–20:00</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-logo">✿ Beauty Garden <span>by Sabina Glezer</span></p>
+    <p>Avotu iela 1, Rīga · <a href="tel:+37126059142">+371 26059142</a> · Katru dienu 9:00–20:00</p>
+    <p class="footer-small">© <span id="year">2026</span> Beauty Garden by Sabina Glezer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
